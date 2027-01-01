@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archiveguard"
+version = "1.0.0"
+description = "Deterministic SHA-256 directory integrity manifests"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ArchiveGuard contributors"}]
+dependencies = []
+readme = "README.md"
+
+[project.scripts]
+archiveguard = "archiveguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["archiveguard"]
